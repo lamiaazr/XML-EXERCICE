@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE meteo SYSTEM "meteo.dtd">
+
+<meteo>
+    <mesure date="2006-1-1">
+        <ville nom="Casa" temperature="22"/> 
+        <ville nom="Rabat" temperature="20"/>
+        <ville nom="Fes" temperature="18"/>
+        <ville nom="Oujda" temperature="19"/>
+    </mesure>
+</meteo>
+
